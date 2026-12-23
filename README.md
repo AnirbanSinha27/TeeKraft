@@ -1,8 +1,25 @@
-# React + Vite
+# TeeKraft
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Design a T-shirt in 3D. Pick a colour, then add your own picture as a logo or across the whole shirt.
 
-Currently, two official plugins are available:
+**[Open TeeKraft](https://teekraft.netlify.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<a href="https://teekraft.netlify.app"><img src="https://raw.githubusercontent.com/AnirbanSinha27/AnirbanSinha27/main/img/teekraft.webp" width="600" alt="Changing the colour of a 3D T-shirt in TeeKraft"></a>
+
+## What it does
+
+- Changes the shirt's colour as you pick
+- Puts your own image on it, as a logo or as a full texture, and turns either one off
+- Turns the shirt a little as you move the mouse
+- Saves a picture of your design
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+## Built with
+
+React, Three.js through React Three Fiber, Valtio, Framer Motion and Tailwind CSS
